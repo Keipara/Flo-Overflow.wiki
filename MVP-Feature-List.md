@@ -5,7 +5,7 @@ Flo Overflow, a Stack Overflow clone, is a website where users can ask questions
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like responding to a question and voting).
-* Logged in users are directed to recent activity questions page based on most recent comment.
+* Logged in users are directed to recent activity questions page based on newest created at time.
 * Logged out users are directed to the main page with a quick pitch/catchphrase, login/sign-up, and search bar 
 * Profile page for each user with username and questions they've asked+
 
