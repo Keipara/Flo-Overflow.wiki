@@ -24,6 +24,7 @@ Flo Overflow, a Stack Overflow clone, is a website where users can ask questions
 * Button to direct user to a post page 
 * Question box, description box, submit button, cancel button 
 * Submitting will redirect to that specific question's page 
+* User without an account does not have access
 
 ## Answer Questions (CRUD)
 * On the specific question's page, have an answer box at the bottom with a submit button
@@ -32,7 +33,6 @@ Flo Overflow, a Stack Overflow clone, is a website where users can ask questions
 ## Search for Questions
 * Searches based on question title
 * Upon submitting, user is redirected to a page with all matching questions
-* User without an account do not have access
 
 ## Upvote / Downvote Answer
 * Upvotes and downvotes are separate values
