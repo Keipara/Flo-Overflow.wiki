@@ -43,6 +43,7 @@ Flo Overflow, a Stack Overflow clone, is a website where users can ask questions
 * Pressing the opposite button will undo the previous button
 
 ## Bonuses
+* Recent Activity
 * Bonus: Question Categories
 * Bonus: Comment on Questions / Answers
 * Bonus: Polymorphic Up/Down Votes: Questions, Answers, Comments
