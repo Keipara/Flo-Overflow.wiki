@@ -1,1 +1,1 @@
-![](https://files.slack.com/files-pri/T03GU501J-F02BPQZ76TF/flow-overflow-schema-v4_final.png)
+![](https://github.com/Keipara/Flo-Overflow/blob/main/flow-overflow-schema-v4_final.png)
