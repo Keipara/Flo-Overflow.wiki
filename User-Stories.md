@@ -1,4 +1,4 @@
-#USERS
+# USERS
 Sign Up
 * As a new user, I want the sign-up form to be easily accessible on the front page under the log-in form so that I can sign up
 * * When I'm on the sign-up page
@@ -28,7 +28,7 @@ Log Out
 * * * I can log out of my account and be redirected to the front page.
 
 
-#FLO QUESTIONS
+# FLO QUESTIONS
 Create
 * As a logged in user, I want to post a flo question through the questions button on the nav bar.
 * * The nav bar should be present in every page on the site.
@@ -55,7 +55,7 @@ Deleting
 * * When I click the delete button, I want to be redirected to a confirmation page to ensure I meant to delete it.
 
 
-#FLO ANSWERS
+# FLO ANSWERS
 Create
 * As a logged in user, I want to be able to respond to any specific question by going on to the post's specific page.
 * * I want to be able to respond to questions through a textbox at the bottom on the question's page and post it through a button next to the textbox.
