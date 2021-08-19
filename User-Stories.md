@@ -62,7 +62,7 @@ Create
 * * Once posted, I want to remain on the updated specific question's page.
 
 Viewing
-* If I am logged in, I want to be able to answer the questions.
+* As a logged in or logged out user, I want to be able to see all the answers to a question.
 * I want to see the comments ordered for most to least popular.
 * * If there are answers with the same votes, then sorted by recent to latest.
 
