@@ -25,7 +25,7 @@ This page displays a form with which a logged in user can write their question, 
 
 
 ## `/questions/:id`
-This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the FauxTweet, this page also displays an update and delete button. Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments. The logged in owners of those FauxComments can update or delete them.
+This page displays individual questions with associated answers and votes, as well as a navigation bar with a question button, login/signup and/or logout buttons. If the logged in user owns the question, this page also displays an update and delete button. Logged in users can vote on the answers on this page, and can post answers. The logged in owners of those answers can update or delete them.
 * `POST /questions/:id/votes`
 * `POST /answers/:id/votes`
 * `PUT /questions/:id`
